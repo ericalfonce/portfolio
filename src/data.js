@@ -265,7 +265,7 @@ export const PROJECTS = [
     year: 2025,
     featured: false,
     mark: null,
-    url: 'https://lenga-safaris.vercel.app',
+    url: 'https://lengasafaris.com',
     repo: 'https://github.com/ericalfonce/lenga-safaris',
     summary:
       'Safari operator site covering Serengeti, Ngorongoro, Kilimanjaro and the ' +
