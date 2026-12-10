@@ -544,9 +544,50 @@ html[data-theme='light'] .theme-toggle .theme-icon--moon { display: block; }
    HERO
    ================================================================ */
 .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.42fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
   max-width: var(--measure);
   margin: 0 auto;
   padding: clamp(5rem, 16vh, 9rem) var(--gutter) clamp(3.5rem, 8vh, 5rem);
+}
+
+.hero__copy { min-width: 0; }
+
+.hero__portrait {
+  width: min(100%, 300px);
+  justify-self: end;
+  margin: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elev);
+}
+.hero__portrait img {
+  width: 100%;
+  aspect-ratio: 0.68;
+  object-fit: cover;
+  object-position: center 24%;
+  background: var(--bg-inset);
+}
+.hero__portrait figcaption {
+  padding: 0.65rem 0.15rem 0.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+}
+.hero__portrait figcaption span { color: var(--accent); }
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+  .hero__portrait {
+    width: min(72vw, 300px);
+    justify-self: start;
+  }
 }
 
 .hero__name {
